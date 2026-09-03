@@ -1,0 +1,9 @@
+                    precision    recall  f1-score   support
+
+      Early_Blight       0.98      0.95      0.96       329
+       Late_Blight       1.00      1.00      1.00       146
+Septoria_Leaf_Spot       0.94      0.97      0.95       240
+
+          accuracy                           0.97       715
+         macro avg       0.97      0.97      0.97       715
+      weighted avg       0.97      0.97      0.97       715

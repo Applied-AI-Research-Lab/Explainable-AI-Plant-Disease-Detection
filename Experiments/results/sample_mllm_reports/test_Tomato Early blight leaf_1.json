@@ -1,0 +1,45 @@
+{
+  "image_id": "test_Tomato Early blight leaf_1.jpg",
+  "ground_truth": "Tomato_Early_blight_leaf",
+  "model_id": "unsloth/Qwen3.5-4B",
+  "vision_experts": {
+    "EfficientNet-B3": [
+      {
+        "class": "Tomato_Early_blight_leaf",
+        "confidence": 0.4612
+      },
+      {
+        "class": "Tomato_leaf_bacterial_spot",
+        "confidence": 0.146
+      },
+      {
+        "class": "Tomato_Septoria_leaf_spot",
+        "confidence": 0.0941
+      }
+    ],
+    "ConvNeXt-Tiny": [
+      {
+        "class": "Tomato_Early_blight_leaf",
+        "confidence": 0.4857
+      },
+      {
+        "class": "Tomato_leaf_bacterial_spot",
+        "confidence": 0.2939
+      },
+      {
+        "class": "Tomato_Septoria_leaf_spot",
+        "confidence": 0.1948
+      }
+    ]
+  },
+  "mllm_analysis": {
+    "final_diagnosis": "Tomato_Early_blight_leaf",
+    "confidence": "High",
+    "arbitration_reasoning": "Both models identified Early Blight as #1, making this the strongest consensus diagnosis. The visual symptoms of concentric target spot lesions with light green halos surrounding large necrotic areas are classic early blight signs, appearing distinct from the irregular spots of Septoria or the water-soaked irregular spots of bacterial spot.",
+    "visual_symptoms_observed": "Large, dark brown to black necrotic spots on leaves forming concentric rings (target-board sign) with light green halos. Lesions vary in size from small spots to leaf margins.",
+    "risk_level": "Critical",
+    "business_recommendation": "Immediate application of a copper-based fungicide or mefenoxam-based spray is required to prevent rapid canopy collapse. Estimated financial loss: \u20ac45,000 to \u20ac50,000 if not treated within 48 hours.",
+    "treatment_window_hours": 48
+  },
+  "raw_response": "{\n  \"final_diagnosis\": \"Tomato_Early_blight_leaf\",\n  \"confidence\": \"High\",\n  \"arbitration_reasoning\": \"Both models identified Early Blight as #1, making this the strongest consensus diagnosis. The visual symptoms of concentric target spot lesions with light green halos surrounding large necrotic areas are classic early blight signs, appearing distinct from the irregular spots of Septoria or the water-soaked irregular spots of bacterial spot.\",\n  \"visual_symptoms_observed\": \"Large, dark brown to black necrotic spots on leaves forming concentric rings (target-board sign) with light green halos. Lesions vary in size from small spots to leaf margins.\",\n  \"risk_level\": \"Critical\",\n  \"business_recommendation\": \"Immediate application of a copper-based fungicide or mefenoxam-based spray is required to prevent rapid canopy collapse. Estimated financial loss: \u20ac45,000 to \u20ac50,000 if not treated within 48 hours.\",\n  \"treatment_window_hours\": 48\n}\n"
+}

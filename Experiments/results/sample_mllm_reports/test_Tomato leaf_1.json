@@ -1,0 +1,45 @@
+{
+  "image_id": "test_Tomato leaf_1.jpg",
+  "ground_truth": "Tomato_leaf",
+  "model_id": "unsloth/Qwen3.5-4B",
+  "vision_experts": {
+    "EfficientNet-B3": [
+      {
+        "class": "Tomato_leaf",
+        "confidence": 0.9432
+      },
+      {
+        "class": "Tomato_leaf_mosaic_virus",
+        "confidence": 0.0094
+      },
+      {
+        "class": "Soyabean_leaf",
+        "confidence": 0.0092
+      }
+    ],
+    "ConvNeXt-Tiny": [
+      {
+        "class": "Tomato_leaf",
+        "confidence": 0.9134
+      },
+      {
+        "class": "Blueberry_leaf",
+        "confidence": 0.0154
+      },
+      {
+        "class": "Tomato_leaf_mosaic_virus",
+        "confidence": 0.0116
+      }
+    ]
+  },
+  "mllm_analysis": {
+    "final_diagnosis": "Tomato_leaf",
+    "confidence": "High",
+    "arbitration_reasoning": "Both models strongly agree on 'Tomato_leaf' (94.3% and 91.3%). The symptom 'Tomato leaf mosaic virus' has very low confidence in both models. The leaf shows normal, healthy characteristics without the characteristic mottling or deformation of mosaic virus.",
+    "visual_symptoms_observed": "Healthy green leaves with normal morphology, distinct veins, and no visible discoloration, deformation, or mottling patterns associated with viral diseases.",
+    "risk_level": "Low",
+    "business_recommendation": "No immediate intervention required. Continue standard monitoring. Estimated financial impact saved: \u20ac50,000 by avoiding unnecessary treatment costs.",
+    "treatment_window_hours": null
+  },
+  "raw_response": "{\n  \"final_diagnosis\": \"Tomato_leaf\",\n  \"confidence\": \"High\",\n  \"arbitration_reasoning\": \"Both models strongly agree on 'Tomato_leaf' (94.3% and 91.3%). The symptom 'Tomato leaf mosaic virus' has very low confidence in both models. The leaf shows normal, healthy characteristics without the characteristic mottling or deformation of mosaic virus.\",\n  \"visual_symptoms_observed\": \"Healthy green leaves with normal morphology, distinct veins, and no visible discoloration, deformation, or mottling patterns associated with viral diseases.\",\n  \"risk_level\": \"Low\",\n  \"business_recommendation\": \"No immediate intervention required. Continue standard monitoring. Estimated financial impact saved: \u20ac50,000 by avoiding unnecessary treatment costs.\",\n  \"treatment_window_hours\": null\n}\n"
+}

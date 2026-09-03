@@ -1,0 +1,33 @@
+                            precision    recall  f1-score   support
+
+           Apple_Scab_Leaf       0.78      0.70      0.74        10
+                Apple_leaf       0.57      0.89      0.70         9
+           Apple_rust_leaf       1.00      0.60      0.75        10
+          Bell_pepper_leaf       0.80      0.50      0.62         8
+     Bell_pepper_leaf_spot       0.45      0.56      0.50         9
+            Blueberry_leaf       0.88      0.64      0.74        11
+               Cherry_leaf       0.62      0.50      0.56        10
+       Corn_Gray_leaf_spot       0.09      0.25      0.13         4
+          Corn_leaf_blight       0.57      0.33      0.42        12
+            Corn_rust_leaf       1.00      0.80      0.89        10
+                Peach_leaf       0.88      0.78      0.82         9
+  Potato_leaf_early_blight       0.27      0.21      0.24        14
+   Potato_leaf_late_blight       0.31      0.50      0.38         8
+            Raspberry_leaf       0.88      1.00      0.93         7
+             Soyabean_leaf       0.57      0.50      0.53         8
+Squash_Powdery_mildew_leaf       1.00      0.83      0.91         6
+           Strawberry_leaf       1.00      1.00      1.00         8
+  Tomato_Early_blight_leaf       0.70      0.78      0.74         9
+ Tomato_Septoria_leaf_spot       0.56      0.83      0.67        12
+               Tomato_leaf       0.75      0.38      0.50         8
+Tomato_leaf_bacterial_spot       0.43      0.33      0.38         9
+   Tomato_leaf_late_blight       0.86      0.60      0.71        10
+  Tomato_leaf_mosaic_virus       0.50      0.30      0.38        10
+  Tomato_leaf_yellow_virus       0.92      0.80      0.86        15
+          Tomato_mold_leaf       0.24      0.67      0.35         6
+                grape_leaf       1.00      1.00      1.00        12
+      grape_leaf_black_rot       0.73      1.00      0.84         8
+
+                  accuracy                           0.64       252
+                 macro avg       0.68      0.64      0.64       252
+              weighted avg       0.69      0.64      0.65       252

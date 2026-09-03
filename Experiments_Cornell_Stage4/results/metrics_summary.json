@@ -1,0 +1,46 @@
+{
+  "EfficientNet-B3": {
+    "accuracy": 0.9678,
+    "macro_f1": 0.9725,
+    "weighted_f1": 0.9679,
+    "valid_samples": 715,
+    "total_samples": 715,
+    "coverage": 1.0
+  },
+  "ConvNeXt-Tiny": {
+    "accuracy": 0.9832,
+    "macro_f1": 0.9856,
+    "weighted_f1": 0.9833,
+    "valid_samples": 715,
+    "total_samples": 715,
+    "coverage": 1.0
+  },
+  "Gemma 4 E4B (MLLM)": {
+    "accuracy": 0.9888,
+    "macro_f1": 0.99,
+    "weighted_f1": 0.9888,
+    "valid_samples": 715,
+    "total_samples": 715,
+    "coverage": 1.0,
+    "risk_distribution": {
+      "Medium": 339,
+      "High": 229,
+      "Critical": 147
+    }
+  },
+  "Qwen3.5 4B (MLLM)": {
+    "accuracy": 0.918,
+    "macro_f1": 0.9108,
+    "weighted_f1": 0.92,
+    "valid_samples": 707,
+    "total_samples": 715,
+    "coverage": 0.9888,
+    "risk_distribution": {
+      "Medium": 306,
+      "Critical": 249,
+      "High": 147,
+      "Unknown": 8,
+      "Low": 5
+    }
+  }
+}
