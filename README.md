@@ -6,7 +6,7 @@
 * **DOI**: 
 
 ## Authors
-* **Asst. Prof. Ranjan Sapkota | Cornell University**
+* **Dr. Ranjan Sapkota | Cornell University**
 * **Adj. Asst. Prof. Konstantinos I. Roumeliotis | University of Peloponnese**
 * **Dr. Pengyao Xie | Cornell University**
 * **Prof. Nikolaos D. Tselikas | University of Peloponnese**
